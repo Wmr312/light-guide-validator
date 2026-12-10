@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 2480 3508">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4D0914"/>
+      <stop offset="0.48" stop-color="#86182A"/>
+      <stop offset="1" stop-color="#4A0812"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="44%" r="58%">
+      <stop offset="0" stop-color="#B73A3C" stop-opacity="0.45"/>
+      <stop offset="0.72" stop-color="#7A1424" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#39040D" stop-opacity="0.35"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF0B0"/>
+      <stop offset="0.28" stop-color="#E9C56B"/>
+      <stop offset="0.56" stop-color="#B9842E"/>
+      <stop offset="0.78" stop-color="#F5DA86"/>
+      <stop offset="1" stop-color="#C79A3B"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3C2"/>
+      <stop offset="1" stop-color="#D5A443"/>
+    </linearGradient>
+    <pattern id="brocade" width="440" height="340" patternUnits="userSpaceOnUse">
+      <path d="M-40 200 C20 135 80 145 110 190 C130 110 250 105 275 188 C330 145 400 160 465 225" fill="none" stroke="#F5D77E" stroke-width="3" opacity="0.12"/>
+      <path d="M-20 238 C60 195 110 215 142 250 C195 190 295 205 318 258 C360 228 410 230 460 268" fill="none" stroke="#F5D77E" stroke-width="2" opacity="0.08"/>
+      <circle cx="52" cy="60" r="3" fill="#F5D77E" opacity="0.16"/>
+      <circle cx="350" cy="88" r="2" fill="#F5D77E" opacity="0.12"/>
+    </pattern>
+    <pattern id="lattice" width="90" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0H90V90H0Z" fill="none" stroke="#EBCB74" stroke-width="2" opacity="0.12"/>
+      <circle cx="45" cy="45" r="9" fill="none" stroke="#EBCB74" stroke-width="2" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="2480" height="3508" fill="url(#bg)"/>
+  <rect width="2480" height="3508" fill="url(#glow)"/>
+  <rect width="2480" height="3508" fill="url(#brocade)"/>
+  <path d="M0 0H620L0 620Z M2480 0H1860L2480 620Z M0 3508V2888L620 3508Z M2480 3508V2888L1860 3508Z" fill="url(#lattice)" opacity="0.65"/>
+
+  <rect x="70" y="70" width="2340" height="3368" rx="8" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <rect x="96" y="96" width="2288" height="3316" rx="5" fill="none" stroke="#EBCB74" stroke-width="1.5" opacity="0.58"/>
+  <path d="M70 260V70H260 M2220 70H2410V260 M70 3248V3438H260 M2220 3438H2410V3248" fill="none" stroke="#F7D77A" stroke-width="14"/>
+  <path d="M115 330V115H330 M2150 115H2365V330 M115 3178V3393H330 M2150 3393H2365V3178" fill="none" stroke="#F7D77A" stroke-width="3" opacity="0.8"/>
+
+  <!-- Company and invitation -->
+  <text x="1240" y="205" text-anchor="middle" fill="#F8E7B1" font-family="Noto Sans CJK SC, sans-serif" font-size="48" font-weight="500" letter-spacing="8">【公司名称】</text>
+  <g stroke="#DDB85D" stroke-width="2" opacity="0.75">
+    <path d="M390 285H965"/><path d="M1515 285H2090"/>
+  </g>
+  <circle cx="1000" cy="285" r="4" fill="#F6D77C"/>
+  <circle cx="1480" cy="285" r="4" fill="#F6D77C"/>
+  <text x="1240" y="300" text-anchor="middle" fill="#E9C76E" font-family="Noto Serif CJK SC, serif" font-size="38" letter-spacing="12">福委会敬邀</text>
+  <text x="1240" y="405" text-anchor="middle" fill="#E4C46F" font-family="Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="10">2026 YEAR-END BANQUET</text>
+  <text x="1240" y="510" text-anchor="middle" fill="#FFF0BC" font-family="Noto Sans CJK SC, sans-serif" font-size="58" font-weight="600" letter-spacing="18">2026 尾牙盛典</text>
+
+  <!-- Main title -->
+  <text x="1240" y="755" text-anchor="middle" fill="url(#goldSoft)" font-family="Noto Serif CJK SC, serif" font-size="218" font-weight="900" letter-spacing="20">羊帆启航</text>
+  <text x="1240" y="875" text-anchor="middle" fill="#F9E9B4" font-family="Noto Serif CJK SC, serif" font-size="58" font-weight="500" letter-spacing="28">共 赴 新 程</text>
+  <g transform="translate(1930 555) rotate(7)">
+    <rect width="152" height="152" rx="12" fill="none" stroke="#EAC66A" stroke-width="5"/>
+    <rect x="12" y="12" width="128" height="128" rx="6" fill="none" stroke="#EAC66A" stroke-width="2"/>
+    <text x="76" y="110" text-anchor="middle" fill="#F3D67E" font-family="Noto Serif CJK SC, serif" font-size="100" font-weight="700">福</text>
+  </g>
+
+  <!-- Central zodiac medallion -->
+  <circle cx="1240" cy="1575" r="570" fill="#4D0914" opacity="0.18"/>
+  <circle cx="1240" cy="1575" r="570" fill="none" stroke="#E4BD5E" stroke-width="3" opacity="0.7"/>
+  <circle cx="1240" cy="1575" r="545" fill="none" stroke="#E4BD5E" stroke-width="1.5" stroke-dasharray="5 14" opacity="0.55"/>
+  <circle cx="1240" cy="1575" r="505" fill="none" stroke="#E4BD5E" stroke-width="2" opacity="0.25"/>
+  <text x="1240" y="1780" text-anchor="middle" fill="#F4D77F" opacity="0.09" font-family="Arial, sans-serif" font-size="390" font-weight="700" letter-spacing="-20">2027</text>
+
+  <!-- Orbital decorations -->
+  <g fill="#F4D77F">
+    <circle cx="1240" cy="1005" r="8"/><circle cx="1240" cy="2145" r="8"/>
+    <circle cx="670" cy="1575" r="8"/><circle cx="1810" cy="1575" r="8"/>
+  </g>
+  <g stroke="#F4D77F" stroke-width="3" opacity="0.7">
+    <path d="M835 1150l18 35 38 8-38 9-18 34-9-34-38-9 38-8z"/>
+    <path d="M1640 1905l14 28 30 7-30 7-14 29-7-29-30-7 30-7z"/>
+  </g>
+
+  <!-- Stylized golden goat horns -->
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1162 1438 C1050 1365 895 1215 870 1070 C845 930 955 856 1060 900 C1160 942 1168 1060 1100 1115 C1040 1163 952 1130 950 1060" stroke-width="52"/>
+    <path d="M1318 1438 C1430 1365 1585 1215 1610 1070 C1635 930 1525 856 1420 900 C1320 942 1312 1060 1380 1115 C1440 1163 1528 1130 1530 1060" stroke-width="52"/>
+    <path d="M1150 1400 C1050 1285 930 1180 925 1055" stroke="#FFF1B4" stroke-width="8" opacity="0.65"/>
+    <path d="M1330 1400 C1430 1285 1550 1180 1555 1055" stroke="#FFF1B4" stroke-width="8" opacity="0.65"/>
+  </g>
+  <g fill="none" stroke="#7B1723" stroke-width="13" opacity="0.6">
+    <path d="M912 1015l90 28 M930 1110l105 12 M982 1200l95-15 M1568 1015l-90 28 M1550 1110l-105 12 M1498 1200l-95-15"/>
+  </g>
+
+  <!-- Ears -->
+  <path d="M1090 1390 C955 1305 850 1330 805 1410 C920 1490 1025 1500 1125 1460Z" fill="url(#gold)" stroke="#F9E7A4" stroke-width="5"/>
+  <path d="M1390 1390 C1525 1305 1630 1330 1675 1410 C1560 1490 1455 1500 1355 1460Z" fill="url(#gold)" stroke="#F9E7A4" stroke-width="5"/>
+  <path d="M1060 1415C970 1370 910 1380 870 1415C950 1445 1015 1450 1070 1440Z" fill="#8B2230" opacity="0.65"/>
+  <path d="M1420 1415C1510 1370 1570 1380 1610 1415C1530 1445 1465 1450 1410 1440Z" fill="#8B2230" opacity="0.65"/>
+
+  <!-- Goat face -->
+  <path d="M1080 1370 Q1240 1260 1400 1370 L1360 1635 Q1340 1815 1240 1930 Q1140 1815 1120 1635Z" fill="url(#goldSoft)" stroke="#FFF0B0" stroke-width="6"/>
+  <path d="M1125 1375 Q1150 1270 1240 1305 Q1330 1270 1355 1375 Q1290 1340 1240 1390 Q1190 1340 1125 1375Z" fill="#FFF0B0" opacity="0.9"/>
+  <path d="M1140 1490 Q1190 1455 1220 1505 Q1170 1535 1135 1510Z" fill="#6B1220"/>
+  <path d="M1340 1490 Q1290 1455 1260 1505 Q1310 1535 1345 1510Z" fill="#6B1220"/>
+  <circle cx="1180" cy="1496" r="8" fill="#FFF6D5"/>
+  <circle cx="1300" cy="1496" r="8" fill="#FFF6D5"/>
+  <path d="M1240 1520V1650" fill="none" stroke="#B57C2D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1185 1675 Q1240 1630 1295 1675 Q1270 1745 1240 1755 Q1210 1745 1185 1675Z" fill="#8B2230"/>
+  <path d="M1205 1775 Q1240 1800 1275 1775" fill="none" stroke="#8B2230" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1195 1850 L1240 1980 L1285 1850 Q1240 1890 1195 1850Z" fill="url(#gold)" stroke="#F9E7A4" stroke-width="4"/>
+  <path d="M1105 1570Q1065 1640 1100 1695 M1375 1570Q1415 1640 1380 1695" fill="none" stroke="#C38F38" stroke-width="8" opacity="0.75"/>
+
+  <!-- Clouds around medallion -->
+  <g fill="none" stroke="#EBCB74" stroke-linecap="round" opacity="0.65">
+    <path d="M610 1780h210c55 0 58-82 5-90 12-75 125-80 145-12 58-28 125 5 120 65" stroke-width="7"/>
+    <path d="M1390 1270h210c55 0 58-82 5-90 12-75 125-80 145-12 58-28 125 5 120 65" stroke-width="7"/>
+    <path d="M570 1830h270 M1640 1320h270" stroke-width="3"/>
+  </g>
+
+  <!-- Side blessings -->
+  <g fill="#E8C46C" font-family="Noto Serif CJK SC, serif" font-size="46" text-anchor="middle">
+    <text x="410" y="1270">三<tspan x="410" dy="78">阳</tspan><tspan x="410" dy="78">开</tspan><tspan x="410" dy="78">泰</tspan></text>
+    <text x="2070" y="1270">万<tspan x="2070" dy="78">象</tspan><tspan x="2070" dy="78">更</tspan><tspan x="2070" dy="78">新</tspan></text>
+  </g>
+  <g fill="none" stroke="#D6AB4B" stroke-width="2" opacity="0.7">
+    <rect x="350" y="1160" width="120" height="390" rx="60"/>
+    <rect x="2010" y="1160" width="120" height="390" rx="60"/>
+  </g>
+  <text x="1240" y="2075" text-anchor="middle" fill="#F9E6A8" font-family="Noto Serif CJK SC, serif" font-size="48" font-weight="600" letter-spacing="12">喜迎 2027 丁未羊年</text>
+
+  <!-- Event highlights -->
+  <text x="1240" y="2335" text-anchor="middle" fill="#F7E5B0" font-family="Noto Sans CJK SC, sans-serif" font-size="43" font-weight="500" letter-spacing="5">尾牙盛宴 · 员工才艺 · 团队互动 · 幸运抽奖</text>
+  <g stroke="#DDB85D" stroke-width="2" opacity="0.75">
+    <path d="M420 2415H1130"/><path d="M1350 2415H2060"/>
+  </g>
+  <path d="M1240 2397l18 18-18 18-18-18z" fill="#EBCB74"/>
+
+  <!-- Date, time, venue -->
+  <text x="1240" y="2655" text-anchor="middle" fill="url(#goldSoft)" font-family="Arial, sans-serif" font-size="172" font-weight="700" letter-spacing="8">2026.12</text>
+  <text x="1240" y="2740" text-anchor="middle" fill="#DDB85D" font-family="Arial, sans-serif" font-size="30" letter-spacing="12">CELEBRATE TOGETHER · SAIL FORWARD</text>
+  <text x="1240" y="2845" text-anchor="middle" fill="#FFF0BC" font-family="Noto Sans CJK SC, sans-serif" font-size="43" font-weight="500" letter-spacing="3">【具体日期】　17:30 恭候入场 · 18:00 喜乐开席</text>
+  <text x="1240" y="2940" text-anchor="middle" fill="#F6DEA0" font-family="Noto Sans CJK SC, sans-serif" font-size="46" font-weight="600" letter-spacing="6">【酒店名称 · 宴会厅】</text>
+
+  <!-- Closing banner -->
+  <rect x="510" y="3070" width="1460" height="154" rx="77" fill="url(#gold)"/>
+  <rect x="526" y="3086" width="1428" height="122" rx="61" fill="none" stroke="#FFF0B0" stroke-width="2" opacity="0.75"/>
+  <text x="1240" y="3168" text-anchor="middle" fill="#5C0B17" font-family="Noto Serif CJK SC, serif" font-size="58" font-weight="800" letter-spacing="12">岁末尾牙 · 感恩同行</text>
+  <text x="1240" y="3345" text-anchor="middle" fill="#EBCB74" font-family="Noto Serif CJK SC, serif" font-size="36" letter-spacing="5">愿新岁三阳开泰，愿我们携手向前</text>
+</svg>
