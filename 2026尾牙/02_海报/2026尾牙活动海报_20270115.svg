@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 2100 2970">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1B4"/><stop offset="0.35" stop-color="#E9C56B"/>
+  <stop offset="0.65" stop-color="#B9842E"/><stop offset="1" stop-color="#F5DA86"/>
+ </linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFF3C2"/><stop offset="1" stop-color="#D5A443"/>
+ </linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#4A0A15"/><stop offset="0.55" stop-color="#3B0810"/><stop offset="1" stop-color="#2C050C"/>
+ </linearGradient>
+ <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7E0F1E"/><stop offset="0.5" stop-color="#9C1B2C"/><stop offset="1" stop-color="#7E0F1E"/>
+ </linearGradient>
+</defs>
+<rect width="2100" height="2970" fill="url(#bg)"/>
+<rect x="58" y="58" width="1984" height="2854" fill="none" stroke="#C79A3B" stroke-width="7"/>
+<rect x="86" y="86" width="1928" height="2798" fill="none" stroke="#7E5525" stroke-width="3"/>
+<text x="1050" y="250" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="46" fill="#F4E4B5" font-weight="bold" text-anchor="middle" opacity="1.0" letter-spacing="5">ADVANTECH  研华</text>
+<line x1="700" y1="292" x2="1400" y2="292" stroke="#C79A3B" stroke-width="4"/>
+<text x="1050" y="372" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#C79A3B" font-weight="normal" text-anchor="middle" opacity="0.95" letter-spacing="5">2026 YEAR-END BANQUET</text>
+<text x="1050" y="580" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="168" fill="#F4E4B5" font-weight="bold" text-anchor="middle" opacity="1.0">2026 尾 牙</text>
+<text x="1050" y="730" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="96" fill="#E9C56B" font-weight="bold" text-anchor="middle" opacity="1.0">羊 帆 启 航  ·  共 赴 新 程</text>
+<text x="1050" y="812" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="42" fill="#F4E4B5" font-weight="normal" text-anchor="middle" opacity="0.92">喜 迎  2027  丁 未 羊 年</text>
+<circle cx="1050" cy="1175" r="292" fill="#5B0D18" stroke="#C79A3B" stroke-width="6"/>
+<circle cx="1050" cy="1175" r="266" fill="none" stroke="#7E5525" stroke-width="3"/>
+
+<g transform="translate(786 911) scale(0.66)">
+ <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M315 350C245 300 130 205 125 115C120 35 195 5 255 40C315 75 310 140 265 165C225 188 180 160 185 115" stroke-width="40"/>
+  <path d="M485 350C555 300 670 205 675 115C680 35 605 5 545 40C485 75 490 140 535 165C575 188 620 160 615 115" stroke-width="40"/>
+ </g>
+ <path d="M300 330C205 275 130 295 100 350C175 405 250 410 325 375Z" fill="url(#gold)" stroke="#F9E7A4" stroke-width="4"/>
+ <path d="M500 330C595 275 670 295 700 350C625 405 550 410 475 375Z" fill="url(#gold)" stroke="#F9E7A4" stroke-width="4"/>
+ <path d="M280 320Q400 235 520 320L495 505Q480 625 400 715Q320 625 305 505Z" fill="url(#face)" stroke="#FFF0B0" stroke-width="5"/>
+ <path d="M315 325Q335 250 400 275Q465 250 485 325Q440 300 400 340Q360 300 315 325Z" fill="#FFF0B0" opacity=".9"/>
+ <path d="M325 405Q360 380 385 415Q350 438 320 420ZM475 405Q440 380 415 415Q450 438 480 420Z" fill="#6B1423"/>
+ <circle cx="355" cy="408" r="6" fill="#FFF6D5"/><circle cx="445" cy="408" r="6" fill="#FFF6D5"/>
+ <path d="M400 430V510" fill="none" stroke="#B57C2D" stroke-width="7" stroke-linecap="round"/>
+ <path d="M365 525Q400 495 435 525Q420 575 400 585Q380 575 365 525Z" fill="#8D1726"/>
+ <path d="M375 610Q400 630 425 610" fill="none" stroke="#8D1726" stroke-width="8" stroke-linecap="round"/>
+ <path d="M375 665L400 755L425 665Q400 690 375 665Z" fill="url(#gold)" stroke="#F9E7A4" stroke-width="3"/>
+</g>
+<path d="M730 1520 L990 1520 L1010 1508 L1030 1520 L1370 1520" fill="none" stroke="#C79A3B" stroke-width="4"/>
+<circle cx="1050" cy="1520" r="9" fill="#C79A3B"/>
+<rect x="240" y="1576" width="1620" height="330" rx="16" fill="url(#band)" stroke="#C79A3B" stroke-width="4"/>
+<text x="1050" y="1680" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="108" fill="#FFFDF8" font-weight="bold" text-anchor="middle" opacity="1.0">2027 / 01 / 15</text>
+<text x="1050" y="1770" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="52" fill="#F4E4B5" font-weight="normal" text-anchor="middle" opacity="1.0">星 期 五  ·  18:00 开 场</text>
+<text x="1050" y="1852" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#E9C56B" font-weight="normal" text-anchor="middle" opacity="1.0">17:30 签 到   ｜   18:18 开 席</text>
+<text x="1050" y="2062" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="76" fill="#FFFDF8" font-weight="bold" text-anchor="middle" opacity="1.0">昆 山 皇 冠 假 日 酒 店</text>
+<text x="1050" y="2136" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#F4E4B5" font-weight="normal" text-anchor="middle" opacity="0.92">萧林中路 666 号 · 昆山招商花园城</text>
+<rect x="280" y="2210" width="480" height="190" rx="14" fill="#8D1726" stroke="#C79A3B" stroke-width="3"/><text x="520.0" y="2272" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#F4E4B5" font-weight="normal" text-anchor="middle" opacity="1.0">签 到</text><text x="520.0" y="2338" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="52" fill="#FFFDF8" font-weight="bold" text-anchor="middle" opacity="1.0">17:30</text>
+<rect x="810" y="2210" width="480" height="190" rx="14" fill="#8D1726" stroke="#C79A3B" stroke-width="3"/><text x="1050.0" y="2272" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#F4E4B5" font-weight="normal" text-anchor="middle" opacity="1.0">开 场</text><text x="1050.0" y="2338" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="52" fill="#FFFDF8" font-weight="bold" text-anchor="middle" opacity="1.0">18:00</text>
+<rect x="1340" y="2210" width="480" height="190" rx="14" fill="#8D1726" stroke="#C79A3B" stroke-width="3"/><text x="1580.0" y="2272" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#F4E4B5" font-weight="normal" text-anchor="middle" opacity="1.0">开 席</text><text x="1580.0" y="2338" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="52" fill="#FFFDF8" font-weight="bold" text-anchor="middle" opacity="1.0">18:18</text>
+<line x1="240" y1="2462" x2="1860" y2="2462" stroke="#7E5525" stroke-width="3"/>
+<text x="1050" y="2536" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#C79A3B" font-weight="bold" text-anchor="middle" opacity="1.0">节 目 亮 点</text>
+<text x="1050" y="2604" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#FFFDF8" font-weight="normal" text-anchor="middle" opacity="1.0">开场舞《金羊献瑞 · 羊帆启航》　｜　相声《羊年说羊》</text>
+<text x="1050" y="2658" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#FFFDF8" font-weight="normal" text-anchor="middle" opacity="1.0">情景剧《研华小当家》　｜　部门舞蹈《研华舞蹈修炼手册》</text>
+<text x="1050" y="2712" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="36" fill="#FFFDF8" font-weight="normal" text-anchor="middle" opacity="1.0">歌曲串烧《卡拉永远 OK》　｜　四轮抽奖 · 互动游戏</text>
+<line x1="240" y1="2762" x2="1860" y2="2762" stroke="#7E5525" stroke-width="3"/>
+<text x="1050" y="2830" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#C79A3B" font-weight="bold" text-anchor="middle" opacity="1.0">ADVANTECH 研华　｜　福利委员会</text>
+<text x="1050" y="2884" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="28" fill="#F4E4B5" font-weight="normal" text-anchor="middle" opacity="0.85">感 谢 同 行　·　共 赴 新 程</text>
+</svg>

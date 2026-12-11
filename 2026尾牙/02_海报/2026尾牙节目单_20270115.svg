@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 2100 2970">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FFF1B4"/><stop offset="0.35" stop-color="#E9C56B"/>
+  <stop offset="0.65" stop-color="#B9842E"/><stop offset="1" stop-color="#F5DA86"/>
+ </linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFF3C2"/><stop offset="1" stop-color="#D5A443"/>
+ </linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#4A0A15"/><stop offset="0.55" stop-color="#3B0810"/><stop offset="1" stop-color="#2C050C"/>
+ </linearGradient>
+ <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7E0F1E"/><stop offset="0.5" stop-color="#9C1B2C"/><stop offset="1" stop-color="#7E0F1E"/>
+ </linearGradient>
+</defs>
+<rect width="2100" height="2970" fill="#FAF6EF"/>
+<rect x="0" y="0" width="2100" height="420" fill="url(#bg)"/>
+<rect x="0" y="420" width="2100" height="10" fill="#C79A3B"/>
+<rect x="58" y="58" width="1984" height="2854" fill="none" stroke="#C79A3B" stroke-width="6" opacity="0.55"/>
+<text x="1050" y="168" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="34" fill="#F4E4B5" font-weight="bold" text-anchor="middle" opacity="0.95" letter-spacing="4">ADVANTECH  研华</text>
+<text x="1050" y="268" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="92" fill="#FFFDF8" font-weight="bold" text-anchor="middle" opacity="1.0">2026 尾 牙 节 目 单</text>
+<text x="1050" y="340" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="44" fill="#E9C56B" font-weight="bold" text-anchor="middle" opacity="1.0">羊 帆 启 航  ·  共 赴 新 程</text>
+<text x="240" y="512" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="46" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">2027 / 01 / 15（周五）</text>
+<text x="1860" y="512" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#5B0D18" font-weight="bold" text-anchor="end" opacity="1.0">昆山皇冠假日酒店</text>
+<text x="1860" y="560" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" fill="#746B64" font-weight="normal" text-anchor="end" opacity="1.0">萧林中路 666 号 · 昆山招商花园城</text>
+<line x1="240" y1="600" x2="1860" y2="600" stroke="#DED5C8" stroke-width="3"/>
+<rect x="240" y="660" width="1620" height="148" rx="10" fill="#FFFDF8" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="660" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="722" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">17:30–18:00</text>
+<text x="300" y="776" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">签到组</text>
+<text x="760" y="722" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">签到迎宾</text>
+<text x="760" y="776" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">签到、抽奖凭证、合影、年度照片轮播</text>
+<rect x="240" y="818" width="1620" height="148" rx="10" fill="#F3EEE5" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="818" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="880" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">18:00–18:18</text>
+<text x="300" y="934" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">主持组</text>
+<text x="760" y="880" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">开场与致辞</text>
+<text x="760" y="934" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">开场视频、主持开场、主管致辞</text>
+<rect x="240" y="976" width="1620" height="148" rx="10" fill="#FFFDF8" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="976" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="1038" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">18:18–18:33</text>
+<text x="300" y="1092" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">主管 / 节目组</text>
+<text x="760" y="1038" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">举杯 + 开场舞</text>
+<text x="760" y="1092" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">举杯开席；《金羊献瑞 · 羊帆启航》</text>
+<rect x="240" y="1134" width="1620" height="148" rx="10" fill="#F3EEE5" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="1134" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="1196" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">18:33–18:48</text>
+<text x="300" y="1250" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">宣传组</text>
+<text x="760" y="1196" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">年度影片</text>
+<text x="760" y="1250" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">年度回顾与感谢，用餐同步</text>
+<rect x="240" y="1292" width="1620" height="148" rx="10" fill="#FFFDF8" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="1292" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="1354" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">18:48–19:08</text>
+<text x="300" y="1408" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">抽奖组 / 演员</text>
+<text x="760" y="1354" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">幸运奖 + 语言节目</text>
+<text x="760" y="1408" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">幸运抽奖；相声《羊年说羊》</text>
+<rect x="240" y="1450" width="1620" height="148" rx="10" fill="#F3EEE5" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="1450" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="1512" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">19:08–19:28</text>
+<text x="300" y="1566" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">游戏组 / 演员</text>
+<text x="760" y="1512" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">游戏一 + 情景剧</text>
+<text x="760" y="1566" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">金羊智多星；《研华小当家 · 新程篇》</text>
+<rect x="240" y="1608" width="1620" height="148" rx="10" fill="#FFFDF8" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="1608" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="1670" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">19:28–19:46</text>
+<text x="300" y="1724" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">抽奖组 / 演员</text>
+<text x="760" y="1670" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">三等奖 + 部门舞蹈</text>
+<text x="760" y="1724" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">第三轮抽奖；《研华舞蹈修炼手册》</text>
+<rect x="240" y="1766" width="1620" height="148" rx="10" fill="#F3EEE5" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="1766" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="1828" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">19:46–20:03</text>
+<text x="300" y="1882" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">游戏组 / 演员</text>
+<text x="760" y="1828" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">游戏二 + 员工歌曲</text>
+<text x="760" y="1882" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">金羊传福；《怒放的生命》</text>
+<rect x="240" y="1924" width="1620" height="148" rx="10" fill="#FFFDF8" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="1924" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="1986" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">20:03–20:23</text>
+<text x="300" y="2040" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">颁奖组 / 抽奖组</text>
+<text x="760" y="1986" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">颁奖 + 二等奖</text>
+<text x="760" y="2040" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">年资与优秀员工表扬；二等奖</text>
+<rect x="240" y="2082" width="1620" height="148" rx="10" fill="#F3EEE5" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="2082" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="2144" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">20:23–20:38</text>
+<text x="300" y="2198" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">节目组</text>
+<text x="760" y="2144" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">歌曲串烧</text>
+<text x="760" y="2198" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">员工 8 分钟 + 主管 5 分钟 + 串场</text>
+<rect x="240" y="2240" width="1620" height="148" rx="10" fill="#FFFDF8" stroke="#EDE5D8" stroke-width="2"/>
+<rect x="240" y="2240" width="10" height="148" rx="5" fill="#8D1726"/>
+<text x="300" y="2302" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="start" opacity="1.0">20:38–21:00</text>
+<text x="300" y="2356" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="start" opacity="1.0">主管 / 全体</text>
+<text x="760" y="2302" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="44" fill="#302A28" font-weight="bold" text-anchor="start" opacity="1.0">大奖与闭幕</text>
+<text x="760" y="2356" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#5B0D18" font-weight="normal" text-anchor="start" opacity="0.92">一等奖、特等奖、合唱、大合影与安全提醒</text>
+<line x1="240" y1="2560" x2="1860" y2="2560" stroke="#DED5C8" stroke-width="3"/>
+<text x="1050" y="2632" font-family="Noto Serif CJK SC, Source Han Serif SC, serif" font-size="40" fill="#8D1726" font-weight="bold" text-anchor="middle" opacity="1.0">四 轮 抽 奖 贯 穿 全 场</text>
+<text x="1050" y="2696" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="32" fill="#5B0D18" font-weight="normal" text-anchor="middle" opacity="1.0">幸运奖　·　三等奖　·　二等奖　·　一等奖　·　特等奖</text>
+<text x="1050" y="2758" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="30" fill="#746B64" font-weight="normal" text-anchor="middle" opacity="1.0">互动游戏：金羊智多星　｜　金羊传福</text>
+<text x="1050" y="2846" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="28" fill="#C79A3B" font-weight="bold" text-anchor="middle" opacity="1.0">ADVANTECH 研华　｜　福利委员会</text>
+<text x="1050" y="2900" font-family="Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="24" fill="#746B64" font-weight="normal" text-anchor="middle" opacity="0.85">节目与时间以现场执行为准</text>
+</svg>
